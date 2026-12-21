@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SCREAM RACE 100 — Басқару</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body class="host-body">
+  <main class="host-wrap">
+    <header class="top"><div class="brand">SCREAM<span>RACE</span><small>100 PLAYERS</small></div><div class="live-pill"><i></i> LIVE GAME</div></header>
+    <section class="hero">
+      <p class="eyebrow">КОЛЛЕДЖГЕ АРНАЛҒАН ИНТЕРАКТИВТІ ОЙЫН</p>
+      <h1>АЙҚАЙЛА.<br><em>ЖЕҢІП ШЫҚ!</em></h1>
+      <p class="sub">Телефонға айқайла — кейіпкерің мәреге қарай жүгіреді!</p>
+      <button id="createBtn" class="main-btn">ОЙЫН БӨЛМЕСІН ҚҰРУ <b>↗</b></button>
+    </section>
+    <section id="lobby" class="lobby hidden">
+      <div class="qr-panel">
+        <div><p class="eyebrow">ҚОСЫЛУ ҮШІН СКАНЕРЛЕ</p><h2>QR-КОДТЫ СКАНЕРЛЕ</h2><p class="muted">Телефоныңыздың камерасымен сканерлеп, атыңызды енгізіңіз.</p></div>
+        <div id="qrcode"></div>
+        <div class="room-code">ROOM CODE <strong id="roomCode">------</strong></div>
+        <p id="joinUrl" class="join-url"></p>
+      </div>
+      <div class="players-panel">
+        <div class="panel-head"><div><p class="eyebrow">ҚАТЫСУШЫЛАР</p><h2><span id="count">0</span><small> / 100</small></h2></div><span class="waiting" id="waitingLabel">ҚАТЫСУШЫЛАР ҚОСЫЛУДА</span></div>
+        <div id="players" class="player-chips"><p class="muted">Әзірге ешкім қосылған жоқ...</p></div>
+        <div class="host-actions"><button id="startBtn" class="main-btn" disabled>START — БАСТАУ</button><button id="resetBtn" class="ghost-btn">ҚАЙТА БАСТАУ</button></div>
+      </div>
+    </section>
+    <section id="race" class="race-panel hidden">
+      <div class="race-title"><p class="eyebrow">ДАУЫСЫҢДЫ ҚОС!</p><h2>КІМ БІРІНШІ МӘРЕГЕ ЖЕТЕДІ?</h2></div>
+      <div id="tracks" class="tracks"></div>
+      <div id="winner" class="winner hidden"></div>
+    </section>
+    <footer>SCREAM RACE 100 <span>•</span> Бір телефон — бір қатысушы</footer>
+  </main>
+  <script src="/host.js"></script>
+</body></html>

@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
+:root{--bg:#090b18;--panel:#14182c;--muted:#a5abc3;--pink:#ff3f8e;--cyan:#4ce7f5;--yellow:#ffe45c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#29305b 0%,var(--bg) 58%);color:#fff;font-family:Inter,Arial,sans-serif;min-height:100vh}.host-wrap{max-width:1250px;margin:auto;padding:28px 26px 20px}.top{display:flex;justify-content:space-between;align-items:center}.brand{font-weight:900;letter-spacing:-1px;font-size:23px}.brand span{color:var(--pink)}.brand small{display:block;font-size:9px;letter-spacing:4px;color:var(--muted);margin-top:3px}.live-pill,.waiting{font-size:10px;letter-spacing:1.5px;color:#9fffe0;border:1px solid #326b67;padding:9px 12px;border-radius:30px}.live-pill i{display:inline-block;width:7px;height:7px;background:#48edb0;border-radius:50%;margin-right:7px}.hero{text-align:center;padding:52px 10px 42px}.eyebrow{font-size:10px;letter-spacing:3px;font-weight:800;color:var(--cyan)}h1{font-size:clamp(48px,8vw,92px);line-height:.91;letter-spacing:-5px;margin:18px 0;font-weight:900}h1 em{font-style:normal;color:var(--pink)}.sub,.muted{color:var(--muted);line-height:1.6}.main-btn{border:0;background:linear-gradient(100deg,var(--pink),#ff754d);color:white;padding:16px 24px;border-radius:12px;font-weight:900;letter-spacing:1px;cursor:pointer;box-shadow:0 9px 30px #ff3f8e38}.main-btn:disabled{opacity:.35;cursor:not-allowed}.main-btn b{margin-left:18px}.lobby{display:grid;grid-template-columns: minmax(250px,.85fr) 1.4fr;gap:18px}.qr-panel,.players-panel,.race-panel{background:#14182ce8;border:1px solid #303652;border-radius:22px;padding:24px}.qr-panel h2,.players-panel h2,.race-title h2{margin:6px 0 10px;font-size:23px}.qr-panel #qrcode{background:white;padding:12px;width:max-content;margin:20px auto;border-radius:12px;min-height:160px;min-width:160px}.room-code{text-align:center;color:var(--muted);font-size:10px;letter-spacing:2px}.room-code strong{display:block;color:var(--yellow);font-size:27px;letter-spacing:5px;margin-top:6px}.join-url{font-size:10px;word-break:break-all;text-align:center;color:var(--muted)}.panel-head{display:flex;justify-content:space-between;align-items:center}.panel-head h2{font-size:40px}.panel-head h2 small{font-size:15px;color:var(--muted)}.waiting{color:var(--yellow);border-color:#716b39}.player-chips{display:flex;flex-wrap:wrap;gap:8px;min-height:150px;align-content:flex-start;margin:20px 0}.chip{padding:9px 12px;border-radius:30px;background:#252b47;border:1px solid #3b456d;font-size:12px}.host-actions{display:flex;gap:10px;flex-wrap:wrap}.ghost-btn{background:transparent;color:#fff;border:1px solid #59617f;padding:14px 18px;border-radius:12px;font-weight:800;cursor:pointer}.race-panel{margin-top:18px}.race-title{text-align:center}.tracks{display:grid;gap:10px;margin-top:20px}.track{display:grid;grid-template-columns:125px 1fr 40px;align-items:center;gap:12px;background:#202641;padding:9px 12px;border-radius:12px}.track-name{font-weight:700;font-size:12px;overflow:hidden;text-overflow:ellipsis}.track-line{height:15px;background:#090d1e;border-radius:20px;overflow:hidden}.track-fill{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--pink));border-radius:20px;transition:width .15s}.track-pct{text-align:right;font-size:11px;color:var(--yellow)}.winner{text-align:center;margin:20px 0 0;padding:20px;border-radius:15px;background:#34294a;color:var(--yellow);font-size:25px;font-weight:900}.hidden{display:none!important}footer{text-align:center;color:#6f7694;font-size:10px;letter-spacing:2px;padding:28px}footer span{color:var(--pink)}.join-body{display:grid;place-items:center;padding:20px}.join-card{width:min(100%,480px);padding:30px;background:#14182c;border:1px solid #303652;border-radius:25px;box-shadow:0 20px 80px #0008}.join-card h1{font-size:48px;letter-spacing:-3px;margin:30px 0}.join-card label{display:block;font-size:10px;letter-spacing:2px;color:var(--cyan);font-weight:800;margin:25px 0 9px}.join-card input{width:100%;padding:16px;border-radius:10px;border:1px solid #414a6d;background:#0c1021;color:white;font-size:17px;margin-bottom:15px}.join-card .main-btn{width:100%}.error{color:#ff7598;font-size:13px}.ready-icon{font-size:45px;color:#48edb0}.meter{height:13px;background:#090d1e;border-radius:20px;margin-top:22px;overflow:hidden}.meter div{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--pink));transition:width .08s}.ready-icon+h1{margin-top:10px}@media(max-width:760px){.lobby{grid-template-columns:1fr}.hero{padding:38px 5px}.host-wrap{padding:20px 14px}.track{grid-template-columns:85px 1fr 35px}.panel-head{align-items:flex-start;gap:8px}.waiting{font-size:8px}}
+
+/* Character racing lanes */
+.race-panel{overflow:hidden}
+.race-title h2{font-size:clamp(20px,3vw,34px);letter-spacing:-1px}
+.tracks{gap:7px;max-height:66vh;overflow-y:auto;padding:4px 5px 8px}
+.race-lane{display:grid;grid-template-columns:minmax(95px,155px) minmax(100px,1fr) 42px;align-items:center;gap:9px;background:linear-gradient(90deg,#202744,#171d35);border:1px solid #343d60;border-radius:12px;padding:7px 9px;min-height:49px}
+.lane-name{display:flex;align-items:center;gap:7px;min-width:0;font-size:11px;font-weight:800}
+.lane-name>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lane-avatar{font-size:21px;filter:drop-shadow(0 2px 3px #0008)}
+.track-road{height:29px;position:relative;border-radius:7px;background:repeating-linear-gradient(90deg,#343b52 0 22px,#252c43 22px 44px);border:1px solid #58617a;overflow:visible}
+.track-road:before,.track-road:after{content:"";position:absolute;left:0;right:0;height:2px;background:#e9e9e9aa}
+.track-road:before{top:3px}.track-road:after{bottom:3px}
+.road-stripes{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 18px,#ffffff20 18px 22px)}
+.runner{position:absolute;z-index:2;top:50%;transform:translateY(-54%);font-size:25px;line-height:1;transition:left .13s linear;filter:drop-shadow(0 3px 3px #0009);animation:bob .32s infinite alternate}
+.finish-line{position:absolute;right:-3px;top:-7px;z-index:3;font-size:25px;line-height:1.2}
+.track-pct{text-align:right;color:var(--yellow);font-size:10px;font-weight:900}
+@keyframes bob{from{transform:translateY(-58%) rotate(-4deg)}to{transform:translateY(-43%) rotate(4deg)}}
+@media(max-width:600px){.race-lane{grid-template-columns:85px minmax(75px,1fr) 34px;gap:5px;padding:6px}.lane-name{font-size:10px}.lane-avatar{font-size:18px}.runner{font-size:21px}.finish-line{font-size:21px}}
+
+/* Side-view vehicle race inspired by the reference screenshot */
+.chip{display:inline-flex;align-items:center;gap:7px}
+.chip-car{font-size:22px;filter:drop-shadow(0 2px 2px #0008)}
+.race-panel{background:linear-gradient(135deg,#101a49,#171239 55%,#10152d)}
+.race-lane{display:grid;grid-template-columns:minmax(100px,155px) minmax(120px,1fr) 42px;align-items:center;gap:10px;background:linear-gradient(90deg,#222b50,#171d37);border:1px solid #3c4a7b;border-radius:10px;padding:7px 10px;min-height:53px}
+.lane-name{display:flex;align-items:center;gap:8px;min-width:0;font-size:11px;font-weight:800}
+.lane-name>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lane-car{font-size:25px;line-height:1;filter:drop-shadow(0 3px 3px #0009)}
+.track-road{height:34px;position:relative;border-radius:5px;background:linear-gradient(#424b62 0 8%,#262d42 8% 88%,#596177 88%);border-bottom:3px solid #a8afc2;overflow:hidden}
+.road-dashes{position:absolute;left:0;right:0;top:50%;height:3px;transform:translateY(-50%);background:repeating-linear-gradient(90deg,#f4f0c9 0 18px,transparent 18px 36px);opacity:.8}
+.car-runner{position:absolute;z-index:2;top:50%;transform:translateY(-57%);font-size:29px;line-height:1;transition:left .12s linear;filter:drop-shadow(0 3px 3px #0009);animation:carBounce .22s infinite alternate}
+.finish-post{position:absolute;right:0;top:-2px;bottom:0;width:7px;background:repeating-conic-gradient(#fff 0 25%,#111 0 50%) 0/9px 9px;border-left:2px solid white;z-index:3}
+.finish-post span{position:absolute;right:2px;top:-18px;font-size:18px}
+@keyframes carBounce{from{transform:translateY(-62%) translateX(0)}to{transform:translateY(-48%) translateX(2px)}}
+.tracks{gap:6px;max-height:68vh;overflow-y:auto;padding:4px}
+@media(max-width:600px){.race-lane{grid-template-columns:85px minmax(75px,1fr) 34px;gap:5px;padding:6px}.lane-name{font-size:10px}.lane-car{font-size:21px}.car-runner{font-size:25px}}
+
+/* Reference-matched big-screen lobby: QR panel left, compact racer tiles right */
+.lobby{display:grid;grid-template-columns:minmax(245px, .72fr) minmax(0, 2fr);gap:14px;align-items:stretch}
+.qr-panel{background:linear-gradient(160deg,#252080,#151344 70%,#17182f);border-color:#4840a5;display:flex;flex-direction:column;justify-content:center}
+.qr-panel h2{font-size:clamp(18px,2vw,26px);line-height:1.15}
+.qr-panel .eyebrow{color:#f35de6}
+.players-panel{background:linear-gradient(145deg,#111a46,#17133b 70%,#10152d);border-color:#393d83;min-width:0}
+.panel-head{align-items:center}
+.panel-head h2{font-size:clamp(32px,4vw,48px);margin:0}
+.player-chips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;min-height:230px;max-height:57vh;overflow-y:auto;align-content:start;margin:15px 0}
+.racer-card{position:relative;min-width:0;min-height:82px;padding:9px 7px 8px;border-radius:11px;border:1px solid #404a89;background:linear-gradient(145deg,#283a79,#20234e 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;overflow:hidden;box-shadow:inset 0 1px 0 #ffffff16}
+.racer-car{font-size:32px;line-height:1.15;filter:drop-shadow(0 3px 3px #0008)}
+.racer-info{display:flex;flex-direction:column;align-items:center;gap:2px;max-width:100%;width:100%;z-index:1}
+.racer-info b{font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;font-weight:800}
+.racer-info span{font-size:8px;color:#b8c8ff;letter-spacing:1px;font-weight:800}
+.racer-progress{height:4px;background:#111631;border-radius:8px;width:85%;overflow:hidden}
+.racer-progress i{display:block;height:100%;background:linear-gradient(90deg,#38e9ff,#ff4edb);border-radius:8px;transition:width .14s}
+.racer-card.is-finished{border-color:#ffe45c;background:linear-gradient(145deg,#62551e,#28234b)}
+.card-flag{position:absolute;right:4px;top:2px;font-size:12px}
+.empty-state{grid-column:1/-1;text-align:center;align-self:center}
+.host-actions{margin-top:auto}
+.winner{font-size:clamp(20px,3vw,34px);background:linear-gradient(90deg,#30275a,#58411d);border:1px solid #ffe45c}
+@media(max-width:900px){.player-chips{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.lobby{grid-template-columns:1fr}.player-chips{grid-template-columns:repeat(3,minmax(0,1fr));max-height:45vh}.qr-panel #qrcode{margin:12px auto}.qr-panel{padding:18px}}
