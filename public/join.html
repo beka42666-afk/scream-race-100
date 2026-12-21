@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="kk">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ойынға қосылу — Scream Race</title><link rel="stylesheet" href="/style.css"><script src="/socket.io/socket.io.js"></script></head>
+<body class="join-body">
+  <main class="join-card">
+    <div class="brand">SCREAM<span>RACE</span><small>100 PLAYERS</small></div>
+    <div id="joinForm">
+      <p class="eyebrow">ОЙЫНҒА ҚОСЫЛУ</p><h1>АЙҚАЙҒА<br><em>ДАЙЫНСЫҢ БА?</em></h1>
+      <label>ЕСІМІҢДІ ЕНГІЗ</label><input id="name" maxlength="22" placeholder="Мысалы: Бекзат" autocomplete="name">
+      <button id="joinBtn" class="main-btn">ОЙЫНҒА ҚОСЫЛУ ↗</button><p id="error" class="error"></p>
+    </div>
+    <div id="ready" class="hidden">
+      <div class="ready-icon">✓</div><p class="eyebrow">СЕН ОЙЫНҒА ҚОСЫЛДЫҢ!</p><h1 id="hello">СӘЛЕМ!</h1>
+      <p class="muted">Телефоныңды дыбыс деңгейін көтеріп ұста. START шыққанда микрофонға айқайла!</p>
+      <button id="micBtn" class="main-btn">МИКРОФОНДЫ ҚОСУ</button>
+      <div id="meter" class="meter"><div id="meterFill"></div></div><p id="micStatus" class="muted">Жүргізушінің бастауын күт.</p>
+    </div>
+  </main>
+  <script src="/join.js"></script>
+</body></html>
